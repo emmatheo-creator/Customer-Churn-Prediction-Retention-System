@@ -10,6 +10,12 @@ The main aim is to identify customers who are likely to leave a telecommunicatio
 
 The project combines machine learning, customer value analysis, and Linear Programming to support business decision-making.
 
+## Project Links
+
+**GitHub Repository:** https://github.com/emmatheo-creator/Customer-Churn-Prediction-Retention-System
+
+**Live Streamlit Dashboard:** https://customer-churn-prediction-retention-system-jviuezbtrcnlywgmmwz.streamlit.app
+
 ## 2. Project Objectives
 
 - Analyze customer data to identify churn patterns.
