@@ -25,10 +25,10 @@ st.set_page_config(
 
 BASE_DIR = Path(__file__).resolve().parent
 
-DATA_PATH = BASE_DIR / "data" / "WA_Fn-UseC_-Telco-Customer-Churn.csv"
+DATA_PATH = BASE_DIR.parent / "data" / "WA_Fn-UseC_-Telco-Customer-Churn.csv"
 
 OPTIMIZED_PATH = (
-    BASE_DIR / "data" / "optimized_retention_customers.csv"
+    BASE_DIR.parent / "data" / "optimized_retention_customers.csv"
 )
 
 # ============================================================
