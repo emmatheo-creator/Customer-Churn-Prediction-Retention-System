@@ -102,7 +102,6 @@ Customer-Churn-Prediction-Retention-System/
 ├── data/
 ├── models/
 ├── notebooks/
-├── powerbi/
 ├── reports/
 ├── screenshots/
 ├── SQL/
@@ -132,5 +131,3 @@ Customer-Churn-Prediction-Retention-System/
 
 Bachelor of Computer Applications (BCA)  
 Siksha 'O' Anusandhan University, India
-
-GitHub: https://github.com/emmatheo-creator
