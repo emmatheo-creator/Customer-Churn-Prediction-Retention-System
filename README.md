@@ -1,142 +1,130 @@
- ## Customer Churn Prediction and Retention Decision Support System
+# AI-Based Customer Churn Prediction and Retention Budget Optimization: A Business Decision Support Framework
 
-A Data Science Portfolio Project | Python • SQL • Machine Learning • Power BI
-
-### A Case Study Using the IBM Telco Customer Churn Dataset
+**A Data Science and Business Analytics Project | Python | SQL | Machine Learning | PuLP | Streamlit**
 
 ## 1. Project Overview
 
-This project develops a Customer Churn Prediction and Retention Decision Support System for a telecommunications company using Python, SQL, Machine Learning, and Power BI.
+This project develops a customer churn prediction and retention budget optimization framework using the IBM Telco Customer Churn dataset.
 
-The main objective is to identify customers who are likely to discontinue their services, understand the factors associated with customer churn, and support data-driven customer retention decisions.
+The main aim is to identify customers who are likely to leave a telecommunications company, estimate their value, and support better retention budget decisions.
 
-This project uses the IBM Telco Customer Churn Dataset as a simulated telecommunications case study. It does not represent actual data from a real telecommunications company.
+The project combines machine learning, customer value analysis, and Linear Programming to support business decision-making.
 
 ## 2. Project Objectives
 
 - Analyze customer data to identify churn patterns.
-- Identify important factors associated with customer churn.
-- Develop a Machine Learning model to predict customer churn.
-- Classify customers according to their churn risk.
-- Analyze customer retention opportunities.
-- Develop a Power BI dashboard for business intelligence and decision support.
+- Identify factors associated with customer churn.
+- Develop and compare machine learning models.
+- Estimate customer value and revenue at risk.
+- Optimize customer selection under a limited retention budget.
+- Develop an interactive Streamlit dashboard.
 
-## 3. Tools and Technologies
+## 3. Dataset
 
-| Tool | Purpose |
+The project uses the IBM Telco Customer Churn dataset, containing 7,043 customer records.
+
+The dataset includes:
+- Customer demographics.
+- Contract information.
+- Internet and phone services.
+- Payment methods.
+- Monthly and total charges.
+- Customer churn status.
+
+## 4. Technologies Used
+
+| Technology | Purpose |
 |---|---|
-| Python | Data cleaning, analysis and visualization |
-| Pandas and NumPy | Data manipulation |
-| Scikit-learn | Machine Learning and model evaluation |
-| SQL | Customer data analysis |
-| Power BI | Interactive dashboard and reporting |
-| Jupyter Notebook | Development environment |
-| GitHub | Project documentation and version control |
+| Python | Programming |
+| Jupyter Notebook | Data analysis |
+| Pandas and NumPy | Data processing |
+| Matplotlib and Seaborn | Data visualization |
+| Scikit-learn | Machine learning |
+| PuLP | Linear Programming optimization |
+| Streamlit | Interactive dashboard |
+| SQL | Database analysis |
 
-## 4. Dataset Information
+## 5. Machine Learning Models
 
-**Dataset:** IBM Telco Customer Churn Dataset
+The following models were developed and compared:
 
-- Total records: 7,043 customers
-- Total features: 21
-- Churned customers: 1,869
-- Churn rate: 26.54%
+- Logistic Regression
+- Balanced Logistic Regression
+- Random Forest
 
-The dataset contains customer demographics, account information,contract details, payment methods, monthly charges, and customer churn status.
+Balanced Logistic Regression achieved the highest recall of 78.6% and F1-score of 61.6% among the tested models.
 
-## 5. Machine Learning Model Evaluation
+## 6. Customer Value Analysis
 
-The project uses a balanced Logistic Regression model for customer churn prediction.
+Customer value was estimated using monthly charges multiplied by twelve.
 
-| Evaluation Metric | Result |
-|---|---:|
-| Accuracy | 74.0% |
-| Precision | 50.7% |
-| Recall | 78.6% |
-| F1-Score | 61.6% |
+**Estimated 12-Month Value = Monthly Charges × 12**
 
-The model was selected with particular attention to recall because identifying customers who are likely to churn is important for retention planning.
+Revenue at risk was estimated using churn probability and customer value.
 
-## 6. Project Structure
+This measure is an estimated 12-month revenue proxy, not a complete Customer Lifetime Value calculation.
+
+## 7. Retention Budget Optimization
+
+PuLP was used to select priority customers under a limited budget.
+
+The optimization assumptions were:
+
+- Total budget: 10,000
+- Cost per customer: 50
+- Selected customers: 200
+- Estimated revenue at risk: 182,321.30
+
+Different retention effectiveness scenarios were also evaluated. These scenarios are assumptions and do not represent actual campaign results.
+
+## 8. Streamlit Dashboard
+
+The interactive dashboard contains:
+
+1. Customer Churn Overview
+2. Customer Value Analysis
+3. Retention Budget Optimization
+4. What-If Scenario Analysis
+5. Decision Support and Recommendations
+6. Research Findings and Conclusion
+
+## 9. Project Structure
 
 ```text
 Customer-Churn-Prediction-Retention-System/
 │
 ├── data/
-│   ├── WA_Fn-UseC_-Telco-Customer-Churn.csv
-│   └── README.md
-│
 ├── models/
-│   ├── balanced_churn_model.pkl
-│   ├── churn_threshold.pkl
-│   ├── complete_churn_pipeline.pkl
-│   └── README.md
-│
 ├── notebooks/
-│   ├── Customer_Churn_Analysis.ipynb
-│   └── README.md
-│
 ├── powerbi/
-│   ├── CUSTOMER CHURN ANALYSIS.pbix
-│   └── README.md
-│
 ├── reports/
-│   ├── CUSTOMER CHURN PREDICTION AND RETENTION DECISION SUPPORT FOR A TELECOMMUNICATIONS COMPANY.pdf
-│   └── README.md
-│
 ├── screenshots/
-│   └── README.md
-│
-├── sql/
-│   ├── churn_analysis.sql
-│   └── README.md
-│
+├── SQL/
+├── app.py
 └── README.md
 ```
 
-## 7. Project Components
+## 10. Key Findings
 
-### Python and Machine Learning
-- Data cleaning and preprocessing.
-- Exploratory Data Analysis (EDA).
-- Customer churn analysis.
-- Logistic Regression classification.
-- Model evaluation.
-- Customer risk analysis and retention prioritization.
+- Overall customer churn rate was 26.54%.
+- Month-to-month contract customers had a higher churn rate.
+- Balanced Logistic Regression achieved 78.6% recall.
+- Customer value analysis helped identify high-value customer groups.
+- Linear Programming supported customer selection under the available budget.
 
-### SQL Analysis
-SQL queries are used to explore customer information and analyze churn-related business patterns.
+## 11. Project Limitations
 
-### Power BI Dashboard
-The dashboard presents key customer churn indicators, customer behavior patterns, and business insights to support decision-making.
+- The dataset may not represent every telecommunications company.
+- Customer value is estimated using 12-month charges.
+- Actual retention campaign results are not available.
+- Retention effectiveness and cost are based on assumptions.
+- The system has not been tested as a live production system.
 
-### Project Report
-The project report documents the problem, methodology, analysis, model evaluation, findings, and recommendations.
-
-## 8. Business Value
-
-This system demonstrates how data analytics and machine learning can help a telecommunications business:
-
-- Identify customers at risk of leaving.
-- Understand customer churn patterns.
-- Support evidence-based business decisions.
-- Improve customer retention planning.
-
-## 9. Limitations
-
-- The project uses a publicly available sample dataset.
-- The findings are based on a simulated case study.
-- Model predictions should be validated before real-world deployment.
-- Retention cost and revenue calculations are illustrative, not actual company financial results.
-
-## 10. Author
+## 12. Author
 
 **EMMANUEL THEODORY RUHUTA**
 
-Academic Background: Bachelor of Computer Applications (BCA)
+Bachelor of Computer Applications (BCA)  
+Siksha 'O' Anusandhan University, India
 
-Areas of Interest: Data Science, Management Science and Engineering, Business Analytics, and Machine Learning.
-
-## 11. Conclusion
-
-This project demonstrates the application of Python, SQL, Machine Learning, and Power BI in developing a customer churn prediction and retention decision support system. It provides practical experience in transforming customer data into meaningful analytical insights and business recommendations.
+GitHub: https://github.com/emmatheo-creator
